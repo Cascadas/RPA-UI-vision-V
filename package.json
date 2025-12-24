@@ -6,7 +6,8 @@
     "start": "cross-env NODE_ENV=development BROWSER=chrome webpack --watch --progress --mode development --config webpack.prod.config.js",
     "start-ff": "cross-env NODE_ENV=development BROWSER=firefox webpack --watch --progress --mode development --config webpack.prod.config.js",
     "build": "cross-env NODE_ENV=production BROWSER=chrome webpack --mode production --config webpack.prod.config.js",
-    "build-ff": "cross-env NODE_ENV=production BROWSER=firefox webpack --mode production --config webpack.prod.config.js"
+    "build-ff": "cross-env NODE_ENV=production BROWSER=firefox webpack --mode production --config webpack.prod.config.js",
+    "install-id": "node build/install_id.js"
   },
   "author": "",
   "license": "ISC",
