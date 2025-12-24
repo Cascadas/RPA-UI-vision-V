@@ -138,7 +138,7 @@ export class Prompt extends React.Component<Required<PromptProps>, State> {
             placeholder={this.props.placeholder}
             value={this.state.value}
             onChange={e => this.setState({ value: e.target.value })}
-            onKeyDown={e => {
+            onKeyUp={e => {
               if ((e as any).keyCode === 13) this.onOk()
             }}
           />

@@ -94,7 +94,7 @@ export default class EditInPlace extends React.Component<EditInPlaceProps> {
           value={this.state.value}
           onChange={e => this.setState({ value: e.target.value })}
           onBlur={this.reset}
-          onKeyDown={(e: any) => {
+          onKeyUp={(e: any) => {
             if (e.keyCode === 13) return this.submit()
             if (e.keyCode === 27) return this.reset()
           }}
